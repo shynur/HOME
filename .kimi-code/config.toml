@@ -48,6 +48,28 @@ reasoning_key = "reasoning_content"
 support_efforts = [ "minimal", "low", "medium", "high", "xhigh", "max" ]
 default_effort = "max"
 
+[models."百炼/glm-5.4"]
+provider = "百炼"
+model = "glm-5.4"
+max_context_size = 1048576
+max_output_size = 131072
+capabilities = [ "image_in", "video_in", "always_thinking", "tool_use" ]
+display_name = "GLM-5.4"
+reasoning_key = "reasoning_content"
+support_efforts = [ "low", "high", "max" ]
+default_effort = "max"
+
+[models."仙工-openai/glm-5.4"]
+provider = "仙工-openai"
+model = "dashscope/glm-5.4"
+max_context_size = 1048576
+max_output_size = 131072
+capabilities = [ "image_in", "video_in", "always_thinking", "tool_use" ]
+display_name = "GLM-5.4"
+reasoning_key = "reasoning_content"
+support_efforts = [ "low", "high", "max" ]
+default_effort = "max"
+
 [models."百炼/qwen3.8-flash"]
 provider = "百炼"
 model = "qwen3.8-flash"
@@ -56,6 +78,28 @@ capabilities = [ "image_in", "video_in", "thinking", "tool_use", "always_thinkin
 display_name = "Qwen3.8 Flash"
 reasoning_key = "reasoning_content"
 support_efforts = [ "minimal", "low", "medium", "high", "xhigh", "max" ]
+default_effort = "max"
+
+[models."百炼/minimax-m4"]
+provider = "百炼"
+model = "MiniMax/MiniMax-M4"
+max_context_size = 1000000
+max_output_size = 524288
+capabilities = [ "image_in", "video_in", "always_thinking", "tool_use" ]
+display_name = "MiniMax-M4"
+reasoning_key = "reasoning_content"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+default_effort = "max"
+
+[models."仙工-openai/minimax-m4"]
+provider = "仙工-openai"
+model = "dashscope/MiniMax/MiniMax-M4"
+max_context_size = 1000000
+max_output_size = 524288
+capabilities = [ "image_in", "video_in", "always_thinking", "tool_use" ]
+display_name = "MiniMax-M4"
+reasoning_key = "reasoning_content"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
 default_effort = "max"
 
 [models."百炼/glm-5.3"]
@@ -297,3 +341,7 @@ capabilities = [ "image_in", "thinking", "tool_use", "always_thinking" ]
 display_name = "DeepSeek V4.1 Flash 1017"
 support_efforts = [ "low", "high", "max" ]
 default_effort = "max"
+
+[secondary_model]
+default_model = "仙工-openai/qwen4-max"
+default_effort = "xhigh"
