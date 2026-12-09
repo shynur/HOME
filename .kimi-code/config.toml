@@ -1,4 +1,4 @@
-default_model = "百炼/k3.1-pro"
+default_model = "仙工-openai/k3.1-pro"
 default_permission_mode = "auto"
 telemetry = false
 auto_session_title = false
@@ -343,5 +343,5 @@ support_efforts = [ "low", "high", "max" ]
 default_effort = "max"
 
 [secondary_model]
-default_model = "仙工-openai/qwen4-max"
-default_effort = "xhigh"
+default_model = "仙工-openai/minimax-m4"
+default_effort = "max"
