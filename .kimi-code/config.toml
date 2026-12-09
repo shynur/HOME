@@ -15,6 +15,7 @@ base_url = "https://dashscope.aliyuncs.com/compatible-mode/v1"
 
 [providers."仙工-openai"]
 type = "openai"
+api_key = "sk-bf-a138e0c3-60e2-423b-b4e2-8d1aca0cf8d6"
 base_url = "https://vibeg.seer-robotics.cn/openai/v1"
 
 [providers."仙工-anthropic"]
