@@ -27,11 +27,11 @@ type = "google-genai"
 
 [providers."DiaoYu1"]
 api_key = "sk-bf-c7208296-990b-4e1e-8c8a-5d966ad953ae"
-base_url = "https://vibeg.seer-robotics.cn/genai"
+base_url = "https://vibeg.seer-robotics.cn/openai/v1"
 type = "openai"
 [providers."DiaoYu2"]
 api_key = "sk-bf-c7208296-990b-4e1e-8c8a-5d966ad953ae"
-base_url = "https://vibeg.seer-robotics.cn/genai"
+base_url = "https://vibeg.seer-robotics.cn/anthropic"
 type = "anthropic"
 [providers."DiaoYu3"]
 api_key = "sk-bf-c7208296-990b-4e1e-8c8a-5d966ad953ae"
