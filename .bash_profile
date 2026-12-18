@@ -1,3 +1,5 @@
+echo 'Logging in...'
+
 export LANG=C.UTF-8  # 留空值的话, Emacs TUI 在 container 里无法显示 汉字.  WHY?
 export LESSCHARSET=utf8  # 否则 `git diff` 显示不了汉字.  WHY?  LESSCHARSET 不是会默认使用 LANG 值吗?
 
