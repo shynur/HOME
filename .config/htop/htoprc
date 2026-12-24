@@ -1,8 +1,6 @@
-# Beware! This file is rewritten by htop when settings are changed in the interface.
-# The parser is also very primitive, and not human-friendly.
 htop_version=3.4.1
 config_reader_min_version=3
-fields=0 2 18 20 49 50 111 46 39 1
+fields=0 20 49 50 111 46 18 39 113 1
 hide_kernel_threads=1
 hide_userland_threads=1
 hide_running_in_container=0
@@ -46,7 +44,7 @@ sort_direction=-1
 tree_sort_direction=1
 tree_view_always_by_pid=0
 all_branches_collapsed=0
-screen:Main=PID STATE NICE STARTTIME TIME NLWP IO_RATE PERCENT_CPU M_RESIDENT Command
+screen:Main=PID STARTTIME TIME NLWP IO_RATE PERCENT_CPU NICE M_RESIDENT OOM Command
 .sort_key=PERCENT_CPU
 .tree_sort_key=PID
 .tree_view_always_by_pid=0
