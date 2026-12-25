@@ -24,19 +24,19 @@ shopt -s autocd  # interactive shell 下, 键入目录名, 自动 cd 过去.
 # 很方便, 必须开启!
 
 # TODO: '--color=auto' 这种东西真的需要吗?
-alias cal='cal --monday'
-alias df='df -hT'
-alias du='du --human-readable'
-alias free='free --human --total'
-alias grep='grep --color=auto --line-number --with-filename'
+alias cal-='cal --monday'
+alias df-='df -hT'
+alias du-='du --human-readable'
+alias free-='free --human --total'
+alias grep-='grep --color=auto --line-number --with-filename'
 alias htop='nice -n 99 htop'
-alias jobs='jobs -l'  # 额外打印 PID.
-alias ls='ls -1 --color=auto --classify --format=verbose --human-readable --size --sort=extension --time-style=long-iso'
-alias mkdir='mkdir -p'
+alias jobs-='jobs -l'  # 额外打印 PID.
+alias ls-='ls -1 --color=auto --classify --format=verbose --human-readable --size --sort=extension --time-style=long-iso'
+alias mkdir-='mkdir -p'
 alias sudo='sudo '
 alias top='nice -n 99 top'
-alias uname='uname --all'
-alias xz='xz -9 --extreme --verbose'  # 我都用 xz 了肯定不在乎 CPU 占用了, 直接最高压缩率走起.
+alias uname-='uname --all'
+alias xz-='xz -9 --extreme --verbose'  # 我都用 xz 了肯定不在乎 CPU 占用了, 直接最高压缩率走起.
 #alias bc='bc --warn'
 #alias bzip2='bzip2 --verbose --best'
 #alias chcon='chcon --verbose'
@@ -64,8 +64,6 @@ alias xz='xz -9 --extreme --verbose'  # 我都用 xz 了肯定不在乎 CPU 占�
 #alias xargs='xargs --no-run-if-empty --verbose'
 
 alias emacs='emacsclient -alternate-editor= -create-frame -quiet --'
-#alias nvim=emacs
-#alias vim=emacs
 
 if false; then  # 暂时没有用 ros 的需求.  而且这玩意 API/usage 也一直在变.
     alias ros2='which -s ros2 || {
