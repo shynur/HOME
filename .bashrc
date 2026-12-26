@@ -23,20 +23,22 @@ IGNOREEOF=10  # 连续读取这么多个 EOF 才会退出, 在此之前只会提
 shopt -s autocd  # interactive shell 下, 键入目录名, 自动 cd 过去.
 # 很方便, 必须开启!
 
+alias sudo='sudo '
 # TODO: '--color=auto' 这种东西真的需要吗?
+# 以下这些命令, 使用和命令本身不重名的 alias, 以防使用者惊讶于输出不符合预期.
 alias cal-='cal --monday'
 alias df-='df -hT'
 alias du-='du --human-readable'
 alias free-='free --human --total'
 alias grep-='grep --color=auto --line-number --with-filename'
-alias htop='nice -n 99 htop'
 alias jobs-='jobs -l'  # 额外打印 PID.
 alias ls-='ls -1 --color=auto --classify --format=verbose --human-readable --size --sort=extension --time-style=long-iso'
 alias mkdir-='mkdir -p'
-alias sudo='sudo '
-alias top='nice -n 99 top'
 alias uname-='uname --all'
 alias xz-='xz -9 --extreme --verbose'  # 我都用 xz 了肯定不在乎 CPU 占用了, 直接最高压缩率走起.
+# TUI 显示什么都不奇怪, 因此预计使用者不会对不符合印象的显示有任何疑惑.
+alias htop='nice -n 99 htop'
+alias top='nice -n 99 top'
 #alias bc='bc --warn'
 #alias bzip2='bzip2 --verbose --best'
 #alias chcon='chcon --verbose'
