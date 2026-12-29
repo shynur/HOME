@@ -24,7 +24,6 @@ shopt -s autocd  # interactive shell 下, 键入目录名, 自动 cd 过去.
 # 很方便, 必须开启!
 
 alias sudo='sudo '
-# TODO: '--color=auto' 这种东西真的需要吗?
 # 以下这些命令, 使用和命令本身不重名的 alias, 以防使用者惊讶于输出不符合预期.
 alias cal-='cal --monday'
 alias df-='df -hT'
