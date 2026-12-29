@@ -356,7 +356,7 @@ default_effort = "max"
 
 
 [secondary_model.models]
-"仙工-openai/minimax-m4" = { description = "适合 复杂任务, 长程任务, 高智力需求的推理, etc.", effort = "max" }
+"仙工-openai/minimax-m4" = { description = "适合 复杂任务, 方案设计, 长程作业, 高智力需求的推理, etc.", effort = "max" }
 "仙工-openai/deepseek-v4.1-flash" = { description = "适合 日常工作, 简单任务, 体力活, etc.", effort = "max" }
 
 
