@@ -61,8 +61,6 @@ Here are guidelines for formatting them:
 
 ### 标点符号
 
-#### zh-CN
-
 当你说 中文 时, 尽可能地使用英文标点符号, 但下列中文标点符号仍允许使用:
 - 顿号 (`、`)
 - 实线 直角引号 (`「...」`): 取代 成对的 弯引号 (`‘...’`) 或 直引号 (`'...'`)
@@ -70,17 +68,19 @@ Here are guidelines for formatting them:
 - 书名号 (`《...》`)
 其余全角符号 (e.g., `。`, `，`, `：`) 禁止使用.
 
-#### en-US
-
 当你说 英文 时:
-
 - 倾向于使用 弯引号 而非 直引号:
   - 使用 `“...”` instead of `"..."`
   - 使用 `‘...’` instead of `'...'`
-  - 使用 `somebody’s something` instead of `somebody's something`
+  - 使用 `somebody’s something` instead of `somebody's something`;
+- 多是用美式英语.
 
 ### 缩写
 
 倾向于使用 Latin abbreviations, e.g. `i.e.` and `et al.`.
 
 允许使用常见的网络用语的缩写, e.g. 某些英文论坛或邮件列表中常见的 `IOW` and `FWIW`.
+
+### Misc
+
+- 表示所有格时, 尤其是说中文时, 使用 `の` 代替 `的`.
