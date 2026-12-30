@@ -2,6 +2,7 @@ default_model = "仙工-openai/qwen4-max"
 default_permission_mode = "auto"
 telemetry = false
 auto_session_title = false
+disable_feedback_survey = true
 
 [thinking]
 enabled = true
@@ -362,3 +363,7 @@ default_effort = "max"
 
 [experimental.cli]
 context_inspector = true
+
+[experimental.desktop]
+context_inspector = true
+
