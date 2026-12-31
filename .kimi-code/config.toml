@@ -361,9 +361,6 @@ default_effort = "max"
 "仙工-openai/deepseek-v4.1-flash" = { description = "适合 日常工作, 简单任务, 体力活, etc.", effort = "max" }
 
 
-[experimental.cli]
-context_inspector = true
-
-[experimental.desktop]
-context_inspector = true
+[prompt_prediction]
+enabled = false
 
